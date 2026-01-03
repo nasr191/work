@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fourty Juice – Fast Food</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #ff6b35;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+        }
+        section {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 1rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #ff6b35;
+            text-align: center;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul li {
+            padding: 0.5rem;
+            font-size: 1.1rem;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #333;
+            color: white;
+        }
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            section {
+                margin: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Fourty Juice – Fast Food</h1>
+        <p>Craving a delicious mix of flavors? Swing by for mouthwatering pizza, tacos, pasticcio, salads, grillades, plats, and burgers! 🍕🌮</p>
+    </header>
+    
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Our family-friendly, casual spot welcomes everyone with a warm vibe. Rated 4.7 stars from 42 reviews.</p>
+        <p>Price range: 1–100 MAD per person.</p>
+        <p><strong>Note:</strong> Temporarily closed.</p>
+    </section>
+    
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <ul>
+            <li>Pizza 🍕</li>
+            <li>Tacos 🌮</li>
+            <li>Pasticcio 🥘</li>
+            <li>Salads 🥗</li>
+            <li>Grillades 🔥</li>
+            <li>Plats 🍽️</li>
+            <li>Burgers 🍔</li>
+        </ul>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Address: N°31, Boulevard Al Joulane, Casablanca 20670</p>
+        <p>Phone: 0665-671004</p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Fourty Juice – Fast Food. All rights reserved.</p>
+    </footer>
+    
+    <script>
+        // Simple interactivity: Alert on menu item click
+        document.querySelectorAll('#menu li').forEach(item => {
+            item.addEventListener('click', () => {
+                alert(`You selected: ${item.textContent}`);
+            });
+        });
+    </script>
+</body>
+</html>
